@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Матвей: обо мне</title>
+<meta name="claude:search" content="Личная страница-визитка Матвея в стиле жидкого стекла: полупрозрачные размытые панели на цветном градиенте. Короткий рассказ о себе: компьютерные игры, дота, английский, вайб-кодинг, и кнопка, которая случайно показывает, кому автор благодарен.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#e4e9ff; --ink:#15123a; --muted:#463f72;
+  --glass:rgba(255,255,255,.42); --glass-line:rgba(255,255,255,.75); --glass-shadow:rgba(60,50,140,.18);
+  --b1:#8f7bff; --b2:#ff8ec4; --b3:#52d6ff; --btn-tint:rgba(110,90,255,.28);
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0b0920; --ink:#f4f1ff; --muted:#bcb6e6;
+    --glass:rgba(255,255,255,.08); --glass-line:rgba(255,255,255,.22); --glass-shadow:rgba(0,0,0,.45);
+    --b1:#5a3df0; --b2:#d1368f; --b3:#1b9bd1; --btn-tint:rgba(140,120,255,.35);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0b0920; --ink:#f4f1ff; --muted:#bcb6e6;
+  --glass:rgba(255,255,255,.08); --glass-line:rgba(255,255,255,.22); --glass-shadow:rgba(0,0,0,.45);
+  --b1:#5a3df0; --b2:#d1368f; --b3:#1b9bd1; --btn-tint:rgba(140,120,255,.35);
+  color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px);background:var(--bg)}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:'Rubik',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;line-height:1.55;background:var(--bg)}
+body::before{content:"";position:fixed;inset:0;z-index:-1;
+  background:
+    radial-gradient(40vmax 40vmax at 12% 8%,var(--b1),transparent 62%),
+    radial-gradient(38vmax 38vmax at 92% 30%,var(--b2),transparent 60%),
+    radial-gradient(44vmax 44vmax at 30% 98%,var(--b3),transparent 62%)}
+main{max-width:880px;margin:0 auto;padding:36px 18px 64px}
+.glass{
+  background:var(--glass);
+  border:1px solid var(--glass-line);
+  border-radius:28px;
+  box-shadow:0 10px 34px var(--glass-shadow), inset 0 1px 0 rgba(255,255,255,.55), inset 0 -1px 0 rgba(255,255,255,.12);
+}
+@supports ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .glass{-webkit-backdrop-filter:blur(26px) saturate(180%);backdrop-filter:blur(26px) saturate(180%)}
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .glass{background:color-mix(in srgb,var(--bg) 80%,white 8%)}
+}
+.hero{padding:36px 28px 32px;margin-bottom:22px}
+h1{font-size:clamp(2.8rem,10vw,5.2rem);line-height:1;margin:0 0 14px;font-weight:800;letter-spacing:-.025em}
+.lead{font-size:1.15rem;max-width:34em;color:var(--muted);margin:0}
+h2{font-size:1.35rem;margin:36px 6px 14px;font-weight:600}
+.facts{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));margin:0;padding:0;list-style:none}
+.facts li{padding:18px 20px;border-radius:24px}
+.facts b{display:block;margin-bottom:4px}
+.thanks{padding:26px 22px 22px}
+#thanks-btn{
+  font:inherit;font-weight:600;color:var(--ink);cursor:pointer;min-height:52px;
+  padding:14px 28px;border-radius:999px;border:1px solid var(--glass-line);
+  background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,.12)),var(--btn-tint);
+  box-shadow:0 8px 22px var(--glass-shadow), inset 0 1px 0 rgba(255,255,255,.8);
+  transition:transform .15s ease,filter .15s ease;
+}
+#thanks-btn:hover{filter:brightness(1.07)}
+#thanks-btn:active{transform:scale(.97)}
+#thanks-btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+#thanks-out{margin:18px 0 0;padding:20px 22px;border-radius:22px;font-size:1.2rem;min-height:4.4em;
+  background:rgba(255,255,255,.14);border:1px solid var(--glass-line);box-shadow:inset 0 1px 0 rgba(255,255,255,.4)}
+#thanks-out.pop{animation:pop .28s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(6px) scale(.98)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){#thanks-out.pop{animation:none}#thanks-btn{transition:none}}
+footer{margin:40px 6px 0;color:var(--muted);font-size:.95rem}
+</style>
+</head>
+<body>
+<main>
+  <section class="glass hero">
+    <h1>Матвей</h1>
+    <p class="lead">Учусь, играю в доту, подтягиваю английский и учусь делать сайты и ботов вместе с ИИ. Это моя первая страница, и это начало.</p>
+  </section>
+
+  <h2>Коротко обо мне</h2>
+  <ul class="facts">
+    <li class="glass"><b>Игры</b>Дота, около 3000 MMR, позиции 2 и 3.</li>
+    <li class="glass"><b>Английский</b>Уровень B1–B2. Читаю нормально, говорить учусь.</li>
+    <li class="glass"><b>Цель</b>Начать зарабатывать на вайб-кодинге и выйти на стабильный доход.</li>
+    <li class="glass"><b>Слабое место</b>Прокрастинация. Поэтому у меня теперь есть план и тот, кто спрашивает отчёт.</li>
+  </ul>
+
+  <h2>Кому я благодарен</h2>
+  <section class="glass thanks">
+    <button id="thanks-btn" type="button">Показать случайного человека</button>
+    <p id="thanks-out" aria-live="polite">Нажми на кнопку, и я вспомню, кому сказать спасибо.</p>
+  </section>
+
+  <footer>Страница собрана с помощью ИИ в декабре 2026 года.</footer>
+</main>
+<script>
+(function(){
+  var people=[
+    "Брат за то, что верил, когда даже я опустил руки",
+    "Тренер, который показал, что я могу больше, чем думаю",
+    "Родители за хорошее детство",
+    "Я сам продолжаю, когда большинство против меня",
+    "Дота за то, что всегда готова выслушать и проработать проблему"
+  ];
+  var btn=document.getElementById("thanks-btn");
+  var out=document.getElementById("thanks-out");
+  var last=-1;
+  btn.addEventListener("click",function(){
+    var i;
+    do{ i=Math.floor(Math.random()*people.length); }while(i===last&&people.length>1);
+    last=i;
+    out.textContent=people[i];
+    out.classList.remove("pop");
+    void out.offsetWidth;
+    out.classList.add("pop");
+  });
+})();
+</script>
+</body>
+</html>
