@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>БарбеРус: барбершоп в Чехове, запись онлайн</title>
+<meta name="description" content="Барбершоп «БарбеРус» в Чехове: мужские и детские стрижки, оформление бороды, королевское бритьё. Рейтинг 4,8 на Яндекс Картах, запись онлайн.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Oswald:wght@500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#14110f; --panel:#1e1916; --line:#3a312a; --text:#f1ebe3; --muted:#b3a698;
+  --accent:#d08c3f; --accent-d:#a96d28; --ink:#1a1008;
+  --display:"Oswald","Arial Narrow",Impact,sans-serif;
+  --body:"Golos Text","Segoe UI",Roboto,Arial,sans-serif;
+  color-scheme:dark;
+}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:400 17px/1.55 var(--body);padding-bottom:env(safe-area-inset-bottom,0)}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{position:sticky;top:0;z-index:5;background:rgba(20,17,15,.93);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:62px}
+.logo{font:600 24px/1 var(--display);text-decoration:none;letter-spacing:1.5px;text-transform:uppercase}
+.logo b{color:var(--accent);font-weight:600}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:8px;background:var(--accent);color:var(--ink);font:600 16px var(--body);text-decoration:none;border:0;cursor:pointer}
+.btn:hover{background:#e09f55}
+.btn.ghost{background:transparent;color:var(--text);border:1.5px solid var(--line)}
+.btn.ghost:hover{border-color:var(--accent);color:var(--accent)}
+header .btn{min-height:40px;padding:0 16px;font-size:15px}
+.hero{padding-top:44px;padding-bottom:30px}
+h1{font:600 clamp(34px,9vw,64px)/1.05 var(--display);text-transform:uppercase;letter-spacing:.5px;max-width:14em}
+.lead{color:var(--muted);max-width:36em;margin:18px 0 26px;font-size:18px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.stripe{height:10px;margin-top:38px;border-radius:5px;background:repeating-linear-gradient(-45deg,var(--accent) 0 14px,var(--bg) 14px 28px);opacity:.85}
+.proof{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin:34px 0}
+.proof div{padding:20px 14px;border-left:1px solid var(--line)}
+.proof div:first-child{border-left:0;padding-left:0}
+.proof strong{display:block;font:600 clamp(28px,7vw,44px)/1.1 var(--display);color:var(--accent)}
+.proof span{color:var(--muted);font-size:14px}
+section{padding:34px 0}
+h2{font:600 clamp(28px,6vw,40px)/1.1 var(--display);text-transform:uppercase;letter-spacing:.5px;margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:24px;max-width:38em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:14px;align-items:start}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:20px}
+.card h3{font:600 22px/1.2 var(--display);text-transform:uppercase;letter-spacing:.5px;margin-bottom:12px;color:var(--accent)}
+.price{list-style:none;padding:0}
+.price li{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:11px 0;border-top:1px solid var(--line);font-size:16px}
+.price li:first-child{border-top:0}
+.price b{font-weight:600;white-space:nowrap}
+.steps{list-style:none;padding:0;display:grid;gap:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;padding:16px 0;border-top:1px solid var(--line)}
+.steps li::before{content:counter(s);display:grid;place-items:center;width:44px;height:44px;border-radius:50%;background:var(--accent);color:var(--ink);font:600 21px var(--display)}
+.steps b{display:block;font-weight:600}
+.steps span{color:var(--muted);font-size:15.5px}
+.contact{display:grid;gap:10px;font-size:18px}
+.contact a{text-decoration:none;border-bottom:1px solid var(--line);width:fit-content}
+.contact a:hover{border-color:var(--accent)}
+.reviews-frame{display:block;width:100%;max-width:560px;height:800px;border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+footer{border-top:1px solid var(--line);padding:22px 0 34px;color:var(--muted);font-size:14px}
+.note{margin-top:8px}
+@media (max-width:520px){.proof div{padding:16px 8px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="logo" href="#top">Барбе<b>Рус</b></a>
+    <a class="btn" href="https://yandex.ru/maps/org/ba_rberus/50109976241">Записаться</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="wrap hero">
+    <h1>Барбершоп в Чехове</h1>
+    <p class="lead">Мужские и детские стрижки, оформление бороды, королевское бритьё. Два мастера, прозрачные цены и запись онлайн.</p>
+    <div class="cta">
+      <a class="btn" href="https://yandex.ru/maps/org/ba_rberus/50109976241">Записаться онлайн</a>
+      <a class="btn ghost" href="https://wa.me/79205239705">Написать в WhatsApp</a>
+    </div>
+    <div class="stripe" aria-hidden="true"></div>
+    <div class="proof">
+      <div><strong>4,8</strong><span>рейтинг на Яндекс Картах</span></div>
+      <div><strong>31</strong><span>оценка клиентов</span></div>
+      <div><strong>2</strong><span>барбера: Шахром и Шахриёр</span></div>
+    </div>
+  </div>
+
+  <section>
+    <div class="wrap">
+      <h2>Услуги и цены</h2>
+      <p class="sub">Выберите мастера и услугу. Цены указаны по данным карточки на Яндекс Картах.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Барбер Шахром</h3>
+          <ul class="price">
+            <li><span>Мужская стрижка</span><b>1900 ₽</b></li>
+            <li><span>Мужская стрижка машинкой</span><b>1300 ₽</b></li>
+            <li><span>Комплекс: стрижка + стрижка бороды</span><b>2800 ₽</b></li>
+            <li><span>Моделирование бороды</span><b>1500 ₽</b></li>
+            <li><span>Детская стрижка</span><b>1500 ₽</b></li>
+            <li><span>Детская классическая стрижка ножницами</span><b>1900 ₽</b></li>
+            <li><span>Королевское бритьё</span><b>1500 ₽</b></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Барбер Шахриёр</h3>
+          <ul class="price">
+            <li><span>Мужская стрижка</span><b>1200 ₽</b></li>
+            <li><span>Мужская стрижка машинкой</span><b>1000 ₽</b></li>
+            <li><span>Комплекс: стрижка + стрижка бороды</span><b>1700 ₽</b></li>
+            <li><span>Моделирование бороды</span><b>1000 ₽</b></li>
+            <li><span>Детская стрижка</span><b>1100 ₽</b></li>
+            <li><span>Детская классическая стрижка ножницами</span><b>1200 ₽</b></li>
+            <li><span>Королевское бритьё</span><b>1200 ₽</b></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Уход и дополнительно</h3>
+          <ul class="price">
+            <li><span>Удлинённая стрижка ножницами</span><b>2200 ₽</b></li>
+            <li><span>Тонировка волос головы</span><b>1500 ₽</b></li>
+            <li><span>Тонировка бороды</span><b>1200 ₽</b></li>
+            <li><span>Удаление волос воском (уши, нос, брови)</span><b>700 ₽</b></li>
+            <li><span>Чёрная очищающая маска для лица</span><b>1500 ₽</b></li>
+            <li><span>Чёрная увлажняющая маска для лица</span><b>1000 ₽</b></li>
+            <li><span>Увлажняющие патчи под глаза</span><b>600 ₽</b></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Как записаться</h2>
+      <ol class="steps">
+        <li><div><b>Выберите мастера и услугу</b><span>Цены выше, для детей есть отдельные стрижки.</span></div></li>
+        <li><div><b>Запишитесь онлайн или напишите</b><span>Кнопка «Записаться» ведёт на запись через Яндекс. Можно написать в WhatsApp или Telegram.</span></div></li>
+        <li><div><b>Приходите в барбершоп</b><span>Чехов, Симферопольское шоссе, 1.</span></div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Отзывы клиентов</h2>
+      <p class="sub">Живые отзывы и рейтинг из карточки барбершопа на Яндекс Картах.</p>
+      <iframe class="reviews-frame" title="Отзывы о БарбеРус на Яндекс Картах" loading="lazy" src="https://yandex.ru/maps-reviews-widget/50109976241?comments"></iframe>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <h2>Контакты</h2>
+      <div class="contact">
+        <a href="tel:+79038678517">+7 (903) 867-85-17</a>
+        <a href="https://wa.me/79205239705">WhatsApp</a>
+        <a href="https://t.me/+79205239705">Telegram</a>
+        <span>Чехов, Симферопольское шоссе, 1</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    БарбеРус. Демо-версия страницы, подготовлена как предложение для барбершопа.
+    <div class="note">Рейтинг, число оценок и цены по данным Яндекс Карт на 16.12.2026.</div>
+  </div>
+</footer>
+</body>
+</html>
